@@ -2790,12 +2790,12 @@ __metadata:
   linkType: hard
 
 "glob@npm:^15.0.0":
-  version: 15.0.9
-  resolution: "glob@npm:15.0.9"
+  version: 15.0.12
+  resolution: "glob@npm:15.0.12"
   dependencies:
-    minimatch: "npm:^11.0.19"
-    path-scurry: "npm:^4.1.4"
-  checksum: 10/77dedc25fab1a7aa98c013b9bcfdef3b8ce61761570bc658760b8a5dcd668aafbb83a3ac96ce4004ee42d7c030edf6c123f5d1b79e734e5eb735a52ae71281cf
+    minimatch: "npm:^11.0.23"
+    path-scurry: "npm:^4.1.5"
+  checksum: 10/43d5bbd5601f0752c8bf22c053f1cfac3777efe49c3a5e8aeead6b5ec0fdf6d587da70e63fa9934cc1950445bb342ffab44dc3c76258e70a09015c131616880e
   languageName: node
   linkType: hard
 
@@ -4021,10 +4021,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-scurry@npm:^4.1.4":
-  version: 4.1.4
-  resolution: "path-scurry@npm:4.1.4"
-  checksum: 10/ecf9266044118e9f739681ba216f704752435feee4da735c7226d0f4b8ecf50ab82bd977d3ed7e9e0798a75dc4e38e051b64d6e33eb0982b8aa8d36461c0a7c8
+"path-scurry@npm:^4.1.5":
+  version: 4.1.5
+  resolution: "path-scurry@npm:4.1.5"
+  checksum: 10/5910ff0f5084d186d99eb16b7b460d9cfd0329cd8117838534397ef17b8ee4fb5cb930728b0ca3f0f56cb8ef35cb35cc117f6335a56501c8dba4b3e9fa1f2da4
   languageName: node
   linkType: hard
 
